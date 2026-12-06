@@ -1,6 +1,6 @@
 # Portafolio · Xavier Zamudio Grau
 
-**Technical Lead & Senior Full Stack Developer** · Barcelona · Remoto
+**Technical Lead & Senior Full Stack Developer** · Barcelona 
 
 Más de 10 años desarrollando software. Hoy lidero el desarrollo a medida, la infraestructura de servidores y la integración de IA en una empresa de software y servicios IT.
 
