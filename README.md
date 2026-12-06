@@ -6,7 +6,7 @@ Más de 10 años desarrollando software. Hoy lidero el desarrollo a medida, la i
 
 ## Proyectos personales
 
-Todos están escritos desde cero, por mi cuenta y con datos ficticios. No contienen código, datos ni información de ningún empleador ni cliente. **El código es privado:** cada enlace lleva a un resumen de su arquitectura, con diagramas, decisiones de diseño y pruebas. Son proyectos de aprendizaje, sin uso comercial.
+Todos están escritos desde cero, por mi cuenta y con datos ficticios. **El código es privado:** cada enlace lleva a un resumen de su arquitectura, con diagramas, decisiones de diseño y pruebas. Son proyectos de aprendizaje, sin uso comercial.
 
 | Proyecto | Resumen |
 |---|---|
