@@ -4,7 +4,7 @@
 
 > 🇬🇧 *Fleet incident & claims management platform (React + Node/TypeScript + PostgreSQL): role-based state machine, tamper-proof audit log enforced by a DB trigger, row-level locking, Spanish full-text search, KPI dashboard and an AI summary that degrades gracefully.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Stack:** React · Node · TypeScript · PostgreSQL · **Pruebas:** 25 tests automatizados con CI en verde
 

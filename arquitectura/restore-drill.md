@@ -4,7 +4,7 @@
 
 > 🇬🇧 *Automated backup restore drills: restores the newest backup (file archives, PostgreSQL dumps, SQLite) into a sandbox — temp directory or throwaway database that is always dropped — then verifies freshness, size, sidecar checksum, a per-file SHA-256 manifest, required paths, table row counts and business-level SQL assertions, measures the real RTO, and reports via Markdown/JSON, Prometheus textfile metrics and Teams/Slack/n8n webhooks. Ships with a hardened systemd timer and Prometheus alert rules; CI restores real dumps against PostgreSQL 16.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Pruebas:** 16 tests automatizados con CI en verde
 

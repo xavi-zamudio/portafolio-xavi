@@ -4,11 +4,11 @@
 
 > 🇬🇧 *AI ticket triage for Zammad (TypeScript/Fastify): strict structured output validated with Zod, rules-engine fallback, guardrail so the AI can never downgrade an outage or security incident, PII masking, HMAC-verified webhook, eval set and n8n alert workflow.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Stack:** Node.js · TypeScript · Fastify · Zod · **Pruebas:** 16 tests automatizados con CI en verde
 
-> Pensado para equipos de soporte de agencias web y proveedores IT: webs caídas, webs comprometidas, correo, tiendas online, accesos y facturación. Lo importante no es que la IA acierte el 95 % de las veces, sino que **el 5 % restante nunca esconda una web caída ni un ataque**.
+> Pensado para un equipo de soporte técnico típico: webs caídas, webs comprometidas, correo, tiendas online, accesos y facturación. Lo importante no es que la IA acierte el 95 % de las veces, sino que **el 5 % restante nunca esconda una web caída ni un ataque**.
 
 ## Cómo funciona
 

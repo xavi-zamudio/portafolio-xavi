@@ -4,7 +4,7 @@
 
 > 🇬🇧 *Backend for AI phone receptionists (Retell / Vapi custom functions): business hours in the client's time zone with split shifts and holidays, appointment slots without double booking, lead and ticket capture with phone validation and urgency detection, conditional call transfer, a post-call "safety net" that turns any unresolved call into a ticket, signed webhooks and outcome stats.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Stack:** Node.js · TypeScript · Fastify · Zod · **Pruebas:** 12 tests automatizados con CI en verde
 
@@ -51,7 +51,7 @@ Cada respuesta incluye `say`, una frase lista para leer en voz alta. **El modelo
 
 ## Control desde el panel de operaciones
 
-`POST /admin/mode` (firmado) permite forzar el estado de la centralita sin tocar la configuración: `auto` (sigue el horario), `open`, `closed`, `holiday` (mensaje de vacaciones) u `oncall_only` (solo pasa llamadas a la guardia). Lo usa [opsdeck](opsdeck.md), el panel de operaciones de marca blanca, para cerrar la centralita ante una caída o activar las vacaciones con un clic.
+`POST /admin/mode` (firmado) permite forzar el estado de la centralita sin tocar la configuración: `auto` (sigue el horario), `open`, `closed`, `holiday` (mensaje de vacaciones) u `oncall_only` (solo pasa llamadas a la guardia). Lo usa [opsdeck](opsdeck.md), el panel de operaciones, para cerrar la centralita ante una caída o activar las vacaciones con un clic.
 
 ## Configuración por cliente
 

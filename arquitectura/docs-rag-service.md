@@ -1,12 +1,12 @@
 # docs-rag-service
 
-**Chat de documentos para varios clientes que cita sus fuentes y prefiere decir "no lo sé" antes que inventar.** Cada cliente sube sus manuales, fichas técnicas o guías y pregunta en lenguaje natural. La respuesta llega con las fuentes exactas (documento, sección y página), y si el modelo cita algo que no existe, la respuesta se descarta.
+**Chat de documentos multi-tenant que cita sus fuentes y prefiere decir "no lo sé" antes que inventar.** Cada cliente sube sus manuales, fichas técnicas o guías y pregunta en lenguaje natural. La respuesta llega con las fuentes exactas (documento, sección y página), y si el modelo cita algo que no existe, la respuesta se descarta.
 
 ![Retrieval](https://img.shields.io/badge/hit%403-100%25-brightgreen)
 
 > 🇬🇧 *Multi-tenant document Q&A: SQLite FTS5 (BM25) + optional embeddings fused with RRF, heading-aware chunking, mandatory citations that are validated before returning, "I don't know" when retrieval finds nothing, and a retrieval evaluation (hit@k, MRR) in CI.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Pruebas:** 13 tests automatizados con CI en verde
 

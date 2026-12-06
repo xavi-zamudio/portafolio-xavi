@@ -4,7 +4,7 @@
 
 > 🇬🇧 *Python toolkit for Spain's VERI*FACTU e-invoicing records: SHA-256 fingerprint chain per issuer, append-only storage, tamper detection, AEAT verification QR and RegistroAlta/RegistroAnulacion XML.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Pruebas:** 19 tests automatizados con CI en verde
 

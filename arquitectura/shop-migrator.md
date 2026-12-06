@@ -4,7 +4,7 @@
 
 > 🇬🇧 *PrestaShop/CSV → WooCommerce catalogue migration: pre-flight validation (duplicate SKUs, broken images, inconsistent variations), dry-run plan, idempotent upsert by SKU incl. variations, retry with backoff on rate limits, and 301 redirect maps for nginx, Apache and the WordPress Redirection plugin.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Pruebas:** 11 tests automatizados con CI en verde
 

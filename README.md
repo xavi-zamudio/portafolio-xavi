@@ -6,7 +6,7 @@ Más de 10 años desarrollando software. Hoy lidero el desarrollo a medida, la i
 
 ## Proyectos personales
 
-Todos están escritos desde cero, por mi cuenta y con datos ficticios. No contienen código, datos ni información de ningún empleador ni cliente. **El código es privado:** cada enlace lleva a un resumen de su arquitectura, con diagramas, decisiones de diseño y pruebas. Puedo enseñar el código en un proceso de selección.
+Todos están escritos desde cero, por mi cuenta y con datos ficticios. No contienen código, datos ni información de ningún empleador ni cliente. **El código es privado:** cada enlace lleva a un resumen de su arquitectura, con diagramas, decisiones de diseño y pruebas. Son proyectos de aprendizaje, sin uso comercial.
 
 | Proyecto | Resumen |
 |---|---|
@@ -20,7 +20,7 @@ Todos están escritos desde cero, por mi cuenta y con datos ficticios. No contie
 | [docs-rag-service](arquitectura/docs-rag-service.md) | RAG multicliente con búsqueda híbrida (BM25 + embeddings), citas verificadas, respuesta "no lo sé" y evaluación en CI |
 | [shop-migrator](arquitectura/shop-migrator.md) | Migración PrestaShop/CSV → WooCommerce con validación previa, upsert idempotente por SKU y redirecciones 301 |
 | [voice-agent-backend](arquitectura/voice-agent-backend.md) | Backend para centralitas con IA de voz: horario, citas, tickets, transferencia y red de seguridad tras la llamada |
-| [opsdeck](arquitectura/opsdeck.md) | Centro de operaciones personalizable con la marca de cada empresa: monitorización, auto-reinicio seguro con antibucle, nota de seguridad por servidor, control de la centralita IA y auditoría encadenada |
+| [opsdeck](arquitectura/opsdeck.md) | Laboratorio de operaciones y seguridad: monitorización, auto-reinicio seguro con antibucle, nota de seguridad por servidor, control de la centralita IA y auditoría encadenada |
 | [restore-drill](arquitectura/restore-drill.md) | Simulacros automáticos de restauración: copias restauradas en entorno aislado, integridad, datos recientes y RTO medido, con systemd y Prometheus |
 
 ## Cómo encajan
@@ -94,4 +94,4 @@ El detalle de mi experiencia por áreas técnicas está en [PROYECTOS.md](PROYEC
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/xavier-zamudio-grau-77633ab0/)
+[LinkedIn](https://www.linkedin.com/in/xavier-zamudio-grau/)

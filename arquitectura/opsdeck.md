@@ -1,22 +1,22 @@
 # opsdeck
 
-**El centro de operaciones de marca blanca para un proveedor IT: monitoriza los servidores de todos tus clientes, reinicia servicios caídos sin entrar en bucles, puntúa la seguridad de cada máquina y controla la centralita con IA. Todo desde un panel con tu marca.**
+**Laboratorio personal de operaciones y seguridad: monitoriza servidores, reinicia servicios caídos sin entrar en bucles, puntúa la seguridad de cada máquina y controla una centralita con IA desde un único panel.**
 
-> 🇬🇧 *White-label operations panel for IT service providers: HTTP/TCP/TLS/systemd/disk checks, safe auto-remediation (consecutive-failure threshold, per-server allowlist, maintenance windows, restart-loop breaker, post-restart verification), security posture grading (SSH, firewall, fail2ban, pending security updates, backup age), AI voice switchboard control, role-based API keys, a hash-chained append-only audit log, and an Ansible hardening playbook whose sudoers grants exactly the commands the panel can run.*
+> 🇬🇧 *Personal operations and security lab: HTTP/TCP/TLS/systemd/disk checks, safe auto-remediation (consecutive-failure threshold, per-server allowlist, maintenance windows, restart-loop breaker, post-restart verification), security posture grading (SSH, firewall, fail2ban, pending security updates, backup age), AI voice switchboard control, role-based API keys, a hash-chained append-only audit log, and an Ansible hardening playbook whose sudoers grants exactly the commands the panel can run.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Stack:** Python · FastAPI · SSH · Ansible · **Pruebas:** 15 tests automatizados con CI en verde
 
 ![Panel de opsdeck en modo demo](../assets/opsdeck/panel.png)
 
-> Pensado para proveedores IT que gestionan decenas de servidores Linux de clientes con webs, API, bases de datos, helpdesk y centralitas con IA. Lo difícil no es detectar que algo cae. Lo difícil es **arreglarlo automáticamente sin empeorarlo** y **demostrar después quién hizo qué**.
+> Pensado como ejercicio sobre un escenario realista: decenas de servidores Linux con webs, API, bases de datos, helpdesk y centralitas con IA. Lo difícil no es detectar que algo cae. Lo difícil es **arreglarlo automáticamente sin empeorarlo** y **demostrar después quién hizo qué**.
 
 ## Arquitectura
 
 ```mermaid
 flowchart LR
-    subgraph Panel["opsdeck (tu marca)"]
+    subgraph Panel["opsdeck"]
         UI[Panel web] --> API[API FastAPI + roles]
         API --> ENG[Motor de checks]
         ENG --> REM[Auto-remediación<br/>con antibucle]
@@ -41,7 +41,7 @@ flowchart LR
 | **Centralita IA** | Cambia el modo de [voice-agent-backend](voice-agent-backend.md) (según horario, abierta, cerrada, vacaciones o solo guardia) y muestra sus métricas: llamadas, fuera de horario, citas y tickets |
 | **Roles** | Claves de API con hash: `viewer` (dirección o cliente), `operator` (guardia) y `admin` (auditoría) |
 | **Auditoría** | Cada acción queda registrada con su autor en un log **encadenado con SHA-256** que la base de datos no deja modificar |
-| **Marca blanca** | Nombre, color e inicial del logo desde la configuración. Un mismo despliegue para cada cliente o para tu equipo |
+| **Tema configurable** | Nombre, color e inicial del logo desde la configuración |
 | **Alertas** | Teams, Slack o cualquier webhook (por ejemplo un flujo de n8n), sin duplicados y con aviso de recuperación |
 
 ## Las 5 reglas de la auto-remediación
@@ -87,13 +87,13 @@ Los tests cubren:
 - La auditoría: bloqueo de modificaciones y detección de manipulación.
 - Los roles y la auditoría de la API.
 - La firma HMAC hacia la centralita.
-- La marca blanca y el escenario completo de la demo.
+- El tema configurable y el escenario completo de la demo.
 
 ## Qué demuestra este proyecto
 
 - Administración de sistemas a escala de proveedor: muchos clientes y servidores heterogéneos, y automatización que **no empeora un incidente**.
 - Seguridad aplicada de verdad: privilegio mínimo de extremo a extremo (panel, ejecutor, sudoers y SSH), hardening reproducible y trazabilidad a prueba de manipulación.
-- Visión de plataforma: el mismo panel une la infraestructura, la centralita con IA y las alertas que orquesta n8n, con la marca de cada cliente.
+- Visión de plataforma: el mismo panel une la infraestructura, la centralita con IA y las alertas que orquesta n8n.
 
 ---
 

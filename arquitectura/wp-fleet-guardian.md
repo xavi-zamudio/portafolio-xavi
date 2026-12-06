@@ -4,7 +4,7 @@
 
 > 🇬🇧 *Weekly security & health audit for fleets of WordPress sites: TLS expiry, security headers, exposed versions, XML-RPC, user enumeration, public debug.log, outdated core/plugins — with A–F grades, week-over-week diff and CI alerts.*
 
-> **Proyecto personal · código privado.** Escrito desde cero, por mi cuenta y con datos ficticios; no contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y decisiones de diseño. El código está disponible para revisión en procesos de selección.
+> **Proyecto personal de aprendizaje · código privado · sin uso comercial.** Escrito desde cero, por mi cuenta y con datos ficticios, para practicar arquitectura, IA y sistemas. No contiene código, datos ni información de ningún empleador ni cliente. Esta página resume su arquitectura y sus decisiones de diseño.
 
 **Pruebas:** 16 tests automatizados con CI en verde
 
