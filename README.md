@@ -59,6 +59,7 @@ flowchart TB
 - **Liderazgo técnico**: coordino el equipo de desarrollo, defino la arquitectura y los estándares (plantillas de proyecto React + Node, revisión de código, despliegues) y respondo ante el cliente.
 - **Plataformas a medida**: aplicaciones de gestión, ERP/CRM, facturación con Verifactu, suscripciones y pasarelas de pago, integraciones con *webservices* y migraciones masivas de datos.
 - **Sistemas y seguridad**: administración de servidores Linux, *hardening* (SSH, firewall, fail2ban), copias automatizadas y verificadas, monitorización con reinicio automático controlado, Cloudflare y respuesta a incidentes.
+- **SEO técnico y marketing digital**: auditorías sobre la web publicada, planes de acción para equipos de contenido, cambios masivos con historial y reversión, visibilidad en buscadores con IA (GEO/AEO, `llms.txt`), SEO local y medición con Search Console.
 - **IA en producción**: asistentes y automatizaciones integrados en plataformas existentes, con control de costes y protección de datos personales.
 
 ## Sectores

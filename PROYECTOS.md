@@ -25,12 +25,34 @@ Sectores con los que he trabajado: administración pública, sanidad, seguros y 
 
 > Proyecto personal relacionado: [shop-migrator](arquitectura/shop-migrator.md).
 
+## 📈 SEO técnico y marketing digital
+
+He diseñado y desarrollado herramientas de trabajo para auditar y mejorar el SEO de parques de webs WordPress, y las uso en el día a día con equipos de contenido y marketing. Mi método:
+
+```mermaid
+flowchart LR
+    A[Rastreo de la web real<br/>sitemap · robots · HTML publicado] --> B[Auditoría priorizada<br/>plan de acción en Excel]
+    B --> C[Cambios masivos<br/>vista previa y confirmación]
+    C --> D[Historial y reversión<br/>quién, qué y cuándo]
+    D --> E[Medición<br/>Search Console antes / después]
+    E --> F[Estrategia con IA<br/>revisión humana]
+    F --> A
+```
+
+- **Auditoría técnica sobre la web publicada**, no solo sobre la base de datos: códigos de estado y redirecciones del sitemap, *noindex* incoherentes, canonical, titles y H1 reales (también con constructores visuales), imágenes sin ALT tal como se ven, datos estructurados, Open Graph y hreflang.
+- **Plan de acción que entiende cualquier equipo**: tareas ordenadas por prioridad, dónde se arregla cada una, quién puede hacerlo y un ejemplo.
+- **Cambios masivos seguros**: importación desde Excel/CSV con vista previa, cambios de indexación solo con confirmación explícita, historial por lote y por página y reversión.
+- **Compatibilidad con los plugins SEO habituales** (Yoast, Rank Math, SEOPress, The SEO Framework y All in One SEO) y webs multilingües y multisitio.
+- **Visibilidad en buscadores con IA (GEO/AEO)**: exportación del contenido a Markdown, `llms.txt` y mejoras de citabilidad para que las IA entiendan y citen la web.
+- **SEO local, IndexNow, velocidad (PageSpeed) y redirecciones 301** automáticas al cambiar una URL.
+- **Canibalización de keywords** con búsquedas reales de Search Console y propuestas asistidas por IA.
+- **Estrategia y contenidos con IA**: estrategias medidas con Search Console comparando el mismo periodo antes y después, ideas para el blog y borradores con traducciones e imagen, siempre revisados por una persona antes de publicar.
+
 ## 🤖 IA aplicada
 
 - Asistentes y automatizaciones con LLMs integrados en plataformas existentes, con control de costes y protección de datos personales.
 - Centralitas telefónicas con IA: atención fuera de horario, citas, tickets y paso a una persona.
 - Chat sobre documentación y agentes sobre bases de datos con garantías de seguridad.
-- Optimización de webs para buscadores y motores de respuesta basados en IA (GEO/AEO).
 
 > Proyectos personales relacionados: [llm-gateway](arquitectura/llm-gateway.md), [sql-guard-agent](arquitectura/sql-guard-agent.md), [docs-rag-service](arquitectura/docs-rag-service.md), [helpdesk-triage](arquitectura/helpdesk-triage.md) y [voice-agent-backend](arquitectura/voice-agent-backend.md).
 
@@ -54,5 +76,7 @@ Sectores con los que he trabajado: administración pública, sanidad, seguros y 
 > Proyectos personales relacionados: [opsdeck](arquitectura/opsdeck.md), [restore-drill](arquitectura/restore-drill.md) y [wp-fleet-guardian](arquitectura/wp-fleet-guardian.md).
 
 ## Stack
+
+SEO: Yoast · Rank Math · SEOPress · Search Console · PageSpeed · IndexNow · `llms.txt` · Schema.org
 
 React · Node.js · TypeScript · PHP · Python · WordPress / WooCommerce · PrestaShop · Joomla · Moodle · MySQL · PostgreSQL · Zammad · Elasticsearch · Linux · Nginx / Apache · Docker · Ansible · Cloudflare · n8n · Verifactu · pasarelas de pago
